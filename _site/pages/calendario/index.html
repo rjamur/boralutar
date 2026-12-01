@@ -1,106 +1,80 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calendário de atividades</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        'heading': ['Oswald', 'sans-serif'],
-                        'body': ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            red: '#dc2626', // red-600
-                            dark: '#09090b', // zinc-950
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Efeito brutalista para botões */
-        .brutalist-btn {
-            box-shadow: 6px 6px 0px #dc2626; /* Sombra vermelha por padrão */
-            transition: all 0.2s ease;
-        }
-        .brutalist-btn.light-shadow {
-            box-shadow: 6px 6px 0px #ffffff;
-        }
-        .brutalist-btn:hover {
-            transform: translate(2px, 2px);
-            box-shadow: 4px 4px 0px currentColor;
-        }
-        .brutalist-btn.light-shadow:hover {
-            box-shadow: 4px 4px 0px #ffffff;
-        }
-        .brutalist-btn:active {
-            transform: translate(6px, 6px);
-            box-shadow: 0px 0px 0px transparent;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-    </style>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L54EQJ2N41"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag("js", new Date());
-
-      gtag("config", "G-L54EQJ2N41");
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendário de atividades | Bora Lutar - Dossiê Ocupação Av. Paraná e Vila Domitila</title>
+  <meta name="description" content="Memória urbana, histórico da terra pública do IAPC/INSS, o caso Maria Juracy Aires e a luta por moradia popular no Cabral.">
+  
+  <!-- Estilos customizados da identidade visual -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✊</text></svg>">
 </head>
-<body class="font-body bg-zinc-100 antialiased selection:bg-brand-red selection:text-white">
+<body>
 
-    <!-- Aqui o Jekyll injeta o conteúdo específico de cada página -->
-    <p>Agenda de reuniões, mutirões, formações e mobilizações.</p>
+  <header class="site-header">
+  <div class="container header-container">
+    <a href="/" class="site-logo">
+      <span class="logo-badge">CABRAL RESISTE</span>
+      <span class="logo-title">BORA LUTAR</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span>
+    </label>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="/">Início</a></li>
+        <li><a href="/origem-gleba-iapc">A Gleba & IAPC</a></li>
+        <li><a href="/vila-domitila">Vila Domitila</a></li>
+        <li><a href="/aquarius-real">Aquarius Real</a></li>
+        <li><a href="/ocupacao-mlb">A Ocupação</a></li>
+        <li><a href="/galeria-acervo">Acervo & Fotos</a></li>
+        <li><a href="/como-apoiar" class="nav-btn">Como Apoiar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
 
-    <footer class="bg-brand-dark text-zinc-500 text-center py-8 text-sm border-t-4 border-brand-red mt-auto">
-        Novo Castelo de Tocas • Ocupação Francisco Bernardo • Resistência e Moradia <br>
-        <span class="text-brand-red font-bold text-lg mt-2 inline-block">Lutar não é crime.</span>
-    </footer>
+  <main class="site-main">
+    <div class="container">
+      <p>Agenda de reuniões, mutirões, formações e mobilizações.</p>
 
-    <script>
-        function copiarPix() {
-            const textArea = document.createElement("textarea");
-            textArea.value = "mlbparana99@gmail.com";
-            document.body.appendChild(textArea);
-            textArea.select();
-            
-            try {
-                document.execCommand('copy');
-                const btn = document.getElementById('copyBtn');
-                if (btn) {
-                    const originalText = btn.innerText;
-                    btn.innerText = "✓ CHAVE COPIADA!";
-                    btn.classList.remove('bg-brand-red', 'hover:bg-red-700');
-                    btn.classList.add('bg-green-600', 'hover:bg-green-700');
-                    setTimeout(() => {
-                        btn.innerText = originalText;
-                        btn.classList.remove('bg-green-600', 'hover:bg-green-700');
-                        btn.classList.add('bg-brand-red', 'hover:bg-red-700');
-                    }, 3000);
-                }
-            } catch (err) {
-                console.error('Erro ao copiar', err);
-            } finally {
-                document.body.removeChild(textArea);
-            }
-        }
-    </script>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>BORA LUTAR</h4>
+      <p>Dossiê comunitário sobre a luta por moradia no Conjunto Residencial João Gualberto (Av. Paraná, 775/799 — Cabral, Curitiba/PR).</p>
+      <p style="margin-top: 10px; color: #cbd5e1; font-style: italic;">"A casa é como o corpo da gente" — Maria Juracy Aires (1954–2024)</p>
+    </div>
+    <div>
+      <h4>Navegação Temática</h4>
+      <ul>
+        <li><a href="/origem-gleba-iapc">Origem das Terras e IAPC</a></li>
+        <li><a href="/vila-domitila">Os Tratores na Vila Domitila</a></li>
+        <li><a href="/aquarius-real">O Caso Maria Juracy Aires</a></li>
+        <li><a href="/ocupacao-mlb">A Ocupação Zumbi e Dandara</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Rede de Solidariedade</h4>
+      <p>Apoie a cozinha comunitária, os mutirões de reformas e a assessoria jurídica popular.</p>
+      <p><a href="/como-apoiar" class="btn-footer">Como Contribuir / Imprensa</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>Acervo Comunitário Independente. Conteúdo livre para reprodução social, acadêmica e militante.</p>
+    </div>
+  </div>
+</footer>
+
+
 </body>
 </html>

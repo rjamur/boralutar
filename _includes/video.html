@@ -1,0 +1,20 @@
+<div class="video-container">
+  {% if include.id and include.id != "" %}
+    <iframe 
+      src="https://www.youtube-nocookie.com/embed/{{ include.id }}" 
+      title="{{ include.titulo | default: 'Vídeo do Acervo Comunitário' }}" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  {% else %}
+    <div class="video-placeholder">
+      <span class="placeholder-icon">🎬</span>
+      <p><strong>[VÍDEO DO YOUTUBE: {{ include.titulo | default: 'Espaço Reservado' }}]</strong></p>
+      <p class="placeholder-sub">Para exibir o vídeo, informe o parâmetro <code>id="ID_DO_VIDEO"</code> na chamada deste componente.</p>
+    </div>
+  {% endif %}
+  {% if include.legenda %}
+    <p class="media-caption">{{ include.legenda }}</p>
+  {% endif %}
+</div>

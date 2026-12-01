@@ -1,22 +1,14 @@
-title: Bora Lutar
-email: contato@boralutar.com.br
-description: >-
-  Site Bora Lutar para organização de ocupações e iniciativas de apoio.
+title: "Bora Lutar - Dossiê Ocupação Av. Paraná e Vila Domitila"
+description: "Memória urbana, histórico da terra pública do IAPC/INSS, o caso Maria Juracy Aires e a luta por moradia popular no Cabral."
 url: "https://boralutar.com.br"
-baseurl: ""
-lang: pt-BR
-markdown: kramdown
+baseurl: "" # Deixe em branco se for na raiz do domínio boralutar.com.br
+
 theme: minima
-plugins: []
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
 
-collections:
-  historias:
-    output: true
-    permalink: /historias/:slug/
-
-defaults:
-  - scope:
-      path: ""
-      type: "historias"
-    values:
-      layout: "dossie"
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+  syntax_highlighter: rouge
