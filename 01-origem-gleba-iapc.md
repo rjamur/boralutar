@@ -17,7 +17,7 @@ A disputa urbana nos bairros Cabral e Ahú envolve uma das maiores áreas histó
 
 ### Registros e Documentos da Época
 
-<div class="photo-grid">
+<div markdown=0 class="photo-grid">
   <div class="photo-card">
     <div style="height:200px; background:#e2e8f0; display:flex; align-items:center; justify-content:center; color:#718096; font-size:0.9rem; text-align:center; padding:10px;">[Foto da Planta de 1927]</div>
     <div class="photo-caption">Planta original do Loteamento Vila Domitila aprovada na Prefeitura Municipal em 1927.</div>

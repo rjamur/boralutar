@@ -8,7 +8,7 @@ permalink: /como-apoiar
 
 A permanência das famílias trabalhadoras no Conjunto João Gualberto depende da solidariedade ativa da comunidade, de estudantes, trabalhadores, advogados e jornalistas.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 30px 0;">
+<div markdown=0 style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 30px 0;">
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #e63946; border-radius: 8px; padding: 22px;">
     <h3 style="margin-top: 0; color: #1d3557;">1. Doações de Alimentos e Higiene</h3>

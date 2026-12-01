@@ -5,7 +5,7 @@ permalink: /
 ---
 
 <!-- oi -->
-<div style="background: linear-gradient(135deg, #1d3557 0%, #0f1c2e 100%); color: #ffffff; padding: 35px 25px; border-radius: 12px; margin-bottom: 35px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<div markdown=0 style="background: linear-gradient(135deg, #1d3557 0%, #0f1c2e 100%); color: #ffffff; padding: 35px 25px; border-radius: 12px; margin-bottom: 35px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
   <span style="background: #e63946; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase;">Dossiê Histórico & Luta Popular</span>
   <h1 style="color: #ffffff; font-size: 2.3rem; margin: 15px 0 10px; line-height: 1.2;">Conjunto João Gualberto: A Cidade Não É Mercadoria</h1>
   <p style="font-size: 1.1rem; color: #e2e8f0; max-width: 820px; line-height: 1.6;">
@@ -23,7 +23,7 @@ permalink: /
 
 ## O Caso em 4 Capítulos
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 25px 0;">
+<div markdown=0 tyle="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 25px 0;">
 
   <div style="background: white; border: 1px solid #e2e8f0; border-top: 4px solid #1d3557; border-radius: 8px; padding: 20px;">
     <h3 style="font-size: 1.15rem; margin-bottom: 8px; color: #1d3557;">1. A Gleba e o IAPC</h3>

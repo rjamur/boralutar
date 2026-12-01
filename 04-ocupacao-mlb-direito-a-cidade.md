@@ -12,7 +12,7 @@ Em outubro de 2026, dezenas de famílias sem-teto organizadas pelo **Movimento d
 
 O prédio estava em ruínas pelo abandono da construtora. As famílias realizaram mutirões de limpeza, conserto hidráulico, distribuição de refeições na cozinha comunitária e acolhimento para mais de 30 crianças.
 
-<div class="photo-grid">
+<div markdown=0 class="photo-grid">
   <div class="photo-card">
     <div style="height:200px; background:#e2e8f0; display:flex; align-items:center; justify-content:center; color:#718096; font-size:0.9rem; text-align:center; padding:10px;">[Foto do Mutirão de Limpeza]</div>
     <div class="photo-caption">Famílias recuperando a infraestrutura das escadas e corredores coletivos.</div>
