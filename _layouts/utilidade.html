@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% if page.title %}{{ page.title }} — {{ site.title | default: "Bora Lutar" }}{% else %}{{ site.title | default: "Bora Lutar" }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="{{ page.title }}" />
+  <meta property="og:description" content="{{ page.description }}" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  {% if page.image %}
+  <meta property="og:image" content="{{ page.image | absolute_url }}" />
+  {% endif %}
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fontes Brutalistas (Space Grotesk, JetBrains Mono, Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            ui: ['"Space Grotesk"', 'sans-serif'],
+            tech: ['"JetBrains Mono"', 'monospace'],
+            story: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Estilização editorial para o conteúdo Markdown ({{ content }}) */
+    .conteudo-utilidade h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: #ffffff;
+      margin-top: 2.75rem;
+      margin-bottom: 1rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid #27272a;
+    }
+    .conteudo-utilidade h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 1.25rem;
+      color: #f4f4f5;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .conteudo-utilidade p {
+      font-family: "Inter", sans-serif;
+      color: #d4d4d8;
+      font-size: 1.0625rem;
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+    }
+    .conteudo-utilidade strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .conteudo-utilidade ul, .conteudo-utilidade ol {
+      font-family: "Inter", sans-serif;
+      color: #d4d4d8;
+      margin-bottom: 1.5rem;
+      padding-left: 1.25rem;
+      space-y: 0.5rem;
+    }
+    .conteudo-utilidade ul {
+      list-style-type: square;
+    }
+    .conteudo-utilidade ol {
+      list-style-type: decimal;
+    }
+    .conteudo-utilidade li {
+      margin-bottom: 0.6rem;
+      line-height: 1.65;
+    }
+    .conteudo-utilidade blockquote,
+    .conteudo-utilidade blockquote.corte {
+      background-color: #000000;
+      border-left: 4px solid #dc2626;
+      padding: 1.25rem 1.5rem;
+      margin: 2rem 0;
+    }
+    .conteudo-utilidade blockquote p {
+      margin-bottom: 0.5rem;
+      color: #e4e4e7;
+    }
+    .conteudo-utilidade blockquote p:last-child {
+      margin-bottom: 0;
+    }
+    .conteudo-utilidade hr {
+      border-color: #27272a;
+      margin: 2.5rem 0;
+    }
+  </style>
+
+  {% if site.google_analytics %}
+    {% include analytics.html %}
+  {% endif %}
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-red-600 selection:text-white">
+
+  <!-- Barra Superior -->
+  <nav class="border-b border-zinc-800 bg-black/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <a href="{{ page.back_link | default: '/' | relative_url }}" class="font-tech text-xs uppercase tracking-widest text-zinc-400 hover:text-white transition">
+        ← BORALUTAR.COM.BR
+      </a>
+      <span class="font-tech text-[11px] uppercase tracking-widest text-red-500 font-bold truncate">
+        // {{ page.kicker | default: "GUIA DE CAMPO • UTILIDADE PÚBLICA" }}
+      </span>
+    </div>
+  </nav>
+
+  <!-- Cabeçalho da Página -->
+  <header class="max-w-4xl mx-auto px-4 pt-10 pb-8 md:pt-14">
+    {% if page.tag_topo %}
+    <p class="font-tech text-xs md:text-sm uppercase tracking-widest text-yellow-500 mb-3">
+      // {{ page.tag_topo }}
+    </p>
+    {% endif %}
+
+    <h1 class="font-ui text-4xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight leading-none mb-5">
+      {{ page.title_part1 | default: page.title }}
+      {% if page.title_highlight %}
+        <span class="text-red-600">{{ page.title_highlight }}</span>
+      {% endif %}
+    </h1>
+
+    {% if page.lead %}
+    <p class="font-story text-lg md:text-xl text-zinc-300 leading-relaxed max-w-3xl">
+      {{ page.lead }}
+    </p>
+    {% endif %}
+
+    <!-- Barra de Compartilhamento Rápido -->
+    <div class="mt-6 flex flex-wrap items-center gap-3">
+      <button
+        type="button"
+        onclick="copiarUrlPagina(this)"
+        class="font-ui text-xs md:text-sm font-bold uppercase tracking-wider bg-red-600 hover:bg-red-700 text-white px-5 py-3 transition cursor-pointer"
+      >
+        COPIAR LINK {{ page.short_url | default: page.url | remove: 'https://' }}
+      </button>
+
+      {% if page.cta_anchor_text and page.cta_anchor_href %}
+      <a
+        href="{{ page.cta_anchor_href }}"
+        class="font-ui text-xs md:text-sm font-bold uppercase tracking-wider bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-100 px-5 py-3 transition"
+      >
+        {{ page.cta_anchor_text }}
+      </a>
+      {% endif %}
+    </div>
+  </header>
+
+  <!-- Figura / Diagrama Principal (Opcional via Front Matter) -->
+  {% if page.image %}
+  <div class="max-w-4xl mx-auto px-4 pb-8">
+    <figure class="bg-zinc-900 border-2 border-zinc-800 p-2 md:p-4">
+      <div class="flex items-center justify-between px-2 pb-2 font-tech text-[11px] uppercase tracking-widest text-zinc-400">
+        <span>{{ page.image_label | default: "FIG. 01 — ESQUEMA TÉCNICO" }}</span>
+        <span class="text-green-500">{{ page.image_badge | default: "INFOGRAFIA" }}</span>
+      </div>
+      <img
+        src="{{ page.image | relative_url }}"
+        alt="{{ page.image_alt | default: page.title }}"
+        class="w-full h-auto block border border-zinc-800"
+      />
+      {% if page.image_caption %}
+      <figcaption class="font-tech text-xs text-zinc-400 mt-3 px-1">
+        // {{ page.image_caption }}
+      </figcaption>
+      {% endif %}
+    </figure>
+  </div>
+  {% endif %}
+
+  <!-- Cards de Regra em 3 Colunas (Opcional via Front Matter `cards`) -->
+  {% if page.cards %}
+  <section id="esquema" class="max-w-4xl mx-auto px-4 py-8 border-t border-zinc-800">
+    {% if page.cards_kicker %}
+    <p class="font-tech text-xs uppercase tracking-widest text-green-500 mb-2">
+      // {{ page.cards_kicker }}
+    </p>
+    {% endif %}
+    {% if page.cards_title %}
+    <h2 class="font-ui text-2xl md:text-4xl font-black uppercase mb-6">
+      {{ page.cards_title }}
+    </h2>
+    {% endif %}
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      {% for card in page.cards %}
+      <div class="bg-zinc-900 border-l-4 {{ card.border_color | default: 'border-green-600' }} p-5">
+        <span class="font-tech text-xs uppercase tracking-widest {{ card.tag_color | default: 'text-green-500' }} block mb-1">
+          {{ card.tag }}
+        </span>
+        <h3 class="font-ui text-xl font-black uppercase text-white mb-2">
+          {{ card.title }}
+        </h3>
+        <p class="font-story text-sm text-zinc-300 leading-relaxed">
+          {{ card.text }}
+        </p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- Corpo Principal do Markdown -->
+  <main class="max-w-4xl mx-auto px-4 py-6 pb-16 conteudo-utilidade">
+    {{ content }}
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-zinc-800 bg-black py-8">
+    <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <p class="font-ui text-sm font-black uppercase tracking-wider text-white">
+          BORA LUTAR • CURITIBA
+        </p>
+        <p class="font-tech text-xs text-zinc-500 mt-1">
+          // Informação prática para quem constrói e circula na cidade.
+        </p>
+      </div>
+      <a href="{{ '/' | relative_url }}" class="font-tech text-xs uppercase tracking-widest text-zinc-400 hover:text-red-500 transition">
+        INÍCIO ↑
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    function copiarUrlPagina(btn) {
+      const url = window.location.href;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          const original = btn.innerText;
+          btn.innerText = 'LINK COPIADO! COLE NO WHATSAPP';
+          btn.classList.replace('bg-red-600', 'bg-green-600');
+          setTimeout(() => {
+            btn.innerText = original;
+            btn.classList.replace('bg-green-600', 'bg-red-600');
+          }, 2500);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
