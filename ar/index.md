@@ -41,7 +41,19 @@ cards:
 ## Diagnóstico rápido dentro do ônibus
 
 * **Ônibus sem ar-condicionado (ou com ar desligado):** Abra o teto na configuração **2 – 1 – 2** e evite escancarar todas as janelas laterais. Deixe frestas ou abra de forma intercalada (uma sim, duas não). Se todas as janelas laterais ficarem totalmente abertas, o vento foge pelas primeiras janelas (efeito Bernoulli) e não chega até o terceiro vagão.
-* **Sol forte com cortinas fechadas:** O tecido encostado na janela bloqueia quase todo o fluxo lateral (perda de carga) e acumula poeira. Nesses dias, o fluxo longitudinal pelas escotilhas do teto passa a ser 100% responsável pela renovação do ar.
+* **Ônibus parado no tubo ou no trânsito lento:** Sem a velocidade do deslocamento, não há pressão dinâmica nem efeito Venturi. Nesse momento, o ar quente naturalmente sobe por **convecção térmica** (efeito chaminé): qualquer alçapão aberto no teto ajuda a liberar o calor acumulado acima das cabeças dos passageiros.
+* **Ônibus com ar-condicionado ("recondição") funcionando:** Mantenha **janelas e escotilhas fechadas** para não jogar fora o ar refrigerado nem desarmar o compressor. A renovação depende da tomada de ar externo no teto. Porém, se o equipamento estiver desligado ou só ventilando ar quente e abafado, aplique imediatamente o esquema **2 – 1 – 2** no teto.
+
+> >_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?
+>
+> O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.
+{: .corte }
+
+> >_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?
+>
+> O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.
+{: .corte }
+carga) e acumula poeira. Nesses dias, o fluxo longitudinal pelas escotilhas do teto passa a ser 100% responsável pela renovação do ar.
 * **Ônibus com ar-condicionado ("recondição") funcionando:** Mantenha **janelas e escotilhas fechadas** para não jogar fora o ar refrigerado nem desarmar o compressor. A renovação depende da tomada de ar externo no teto. Porém, se o equipamento estiver desligado ou só ventilando ar quente e abafado, aplique imediatamente o esquema **2 – 1 – 2** no teto.
 
 > >_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?
