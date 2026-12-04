@@ -48,15 +48,3 @@ cards:
 >
 > O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.
 {: .corte }
-
-> >_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?
->
-> O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.
-{: .corte }
-carga) e acumula poeira. Nesses dias, o fluxo longitudinal pelas escotilhas do teto passa a ser 100% responsável pela renovação do ar.
-* **Ônibus com ar-condicionado ("recondição") funcionando:** Mantenha **janelas e escotilhas fechadas** para não jogar fora o ar refrigerado nem desarmar o compressor. A renovação depende da tomada de ar externo no teto. Porém, se o equipamento estiver desligado ou só ventilando ar quente e abafado, aplique imediatamente o esquema **2 – 1 – 2** no teto.
-
-> >_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?
->
-> O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.
-{: .corte }
