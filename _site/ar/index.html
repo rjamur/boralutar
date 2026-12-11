@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deixa o ar entrar! Como ventilar o biarticulado — Bora Lutar - Dossiê Ocupação Av. Paraná e Vila Domitila</title>
+  <meta name="description" content="Entenda a regra 2-1-2 das escotilhas de teto dos biarticulados para criar um túnel de vento longitudinal e renovar o ar nos três módulos." />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Deixa o ar entrar! Como ventilar o biarticulado" />
+  <meta property="og:description" content="Entenda a regra 2-1-2 das escotilhas de teto dos biarticulados para criar um túnel de vento longitudinal e renovar o ar nos três módulos." />
+  <meta property="og:url" content="http://localhost:4000/ar/" />
+  
+  <meta property="og:image" content="http://localhost:4000/assets/images/busaobi.jpg" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fontes Brutalistas (Space Grotesk, JetBrains Mono, Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            ui: ['"Space Grotesk"', 'sans-serif'],
+            tech: ['"JetBrains Mono"', 'monospace'],
+            story: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Estilização editorial para o conteúdo Markdown (<h2 id="diagnóstico-rápido-dentro-do-ônibus">Diagnóstico rápido dentro do ônibus</h2>
+
+<ul>
+  <li><strong>Ônibus sem ar-condicionado (ou com ar desligado):</strong> Abra o teto na configuração <strong>2 – 1 – 2</strong> e evite escancarar todas as janelas laterais. Deixe frestas ou abra de forma intercalada (uma sim, duas não). Se todas as janelas laterais ficarem totalmente abertas, o vento foge pelas primeiras janelas (efeito Bernoulli) e não chega até o terceiro vagão.</li>
+  <li><strong>Ônibus parado no tubo ou no trânsito lento:</strong> Sem a velocidade do deslocamento, não há pressão dinâmica nem efeito Venturi. Nesse momento, o ar quente naturalmente sobe por <strong>convecção térmica</strong> (efeito chaminé): qualquer alçapão aberto no teto ajuda a liberar o calor acumulado acima das cabeças dos passageiros.</li>
+  <li><strong>Ônibus com ar-condicionado (“recondição”) funcionando:</strong> Mantenha <strong>janelas e escotilhas fechadas</strong> para não jogar fora o ar refrigerado nem desarmar o compressor. A renovação depende da tomada de ar externo no teto. Porém, se o equipamento estiver desligado ou só ventilando ar quente e abafado, aplique imediatamente o esquema <strong>2 – 1 – 2</strong> no teto.</li>
+</ul>
+
+<blockquote class="corte">
+  <blockquote>
+    <p>_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?</p>
+  </blockquote>
+
+  <p>O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.</p>
+</blockquote>
+) */
+    .conteudo-utilidade h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: #ffffff;
+      margin-top: 2.75rem;
+      margin-bottom: 1rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid #27272a;
+    }
+    .conteudo-utilidade h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 1.25rem;
+      color: #f4f4f5;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .conteudo-utilidade p {
+      font-family: "Inter", sans-serif;
+      color: #d4d4d8;
+      font-size: 1.0625rem;
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+    }
+    .conteudo-utilidade strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .conteudo-utilidade ul, .conteudo-utilidade ol {
+      font-family: "Inter", sans-serif;
+      color: #d4d4d8;
+      margin-bottom: 1.5rem;
+      padding-left: 1.25rem;
+      space-y: 0.5rem;
+    }
+    .conteudo-utilidade ul {
+      list-style-type: square;
+    }
+    .conteudo-utilidade ol {
+      list-style-type: decimal;
+    }
+    .conteudo-utilidade li {
+      margin-bottom: 0.6rem;
+      line-height: 1.65;
+    }
+    .conteudo-utilidade blockquote,
+    .conteudo-utilidade blockquote.corte {
+      background-color: #000000;
+      border-left: 4px solid #dc2626;
+      padding: 1.25rem 1.5rem;
+      margin: 2rem 0;
+    }
+    .conteudo-utilidade blockquote p {
+      margin-bottom: 0.5rem;
+      color: #e4e4e7;
+    }
+    .conteudo-utilidade blockquote p:last-child {
+      margin-bottom: 0;
+    }
+    .conteudo-utilidade hr {
+      border-color: #27272a;
+      margin: 2.5rem 0;
+    }
+  </style>
+
+  
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-red-600 selection:text-white">
+
+  <!-- Barra Superior -->
+  <nav class="border-b border-zinc-800 bg-black/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <a href="/" class="font-tech text-xs uppercase tracking-widest text-zinc-400 hover:text-white transition">
+        ← BORALUTAR.COM.BR
+      </a>
+      <span class="font-tech text-[11px] uppercase tracking-widest text-red-500 font-bold truncate">
+        // GUIA DE CAMPO • SAÚDE PÚBLICA
+      </span>
+    </div>
+  </nav>
+
+  <!-- Cabeçalho da Página -->
+  <header class="max-w-4xl mx-auto px-4 pt-10 pb-8 md:pt-14">
+    
+    <p class="font-tech text-xs md:text-sm uppercase tracking-widest text-yellow-500 mb-3">
+      // AERODINÂMICA DO TRANSPORTE COLETIVO • CURITIBA
+    </p>
+    
+
+    <h1 class="font-ui text-4xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight leading-none mb-5">
+      DEIXA O
+      
+        <span class="text-red-600">AR ENTRAR!</span>
+      
+    </h1>
+
+    
+    <p class="font-story text-lg md:text-xl text-zinc-300 leading-relaxed max-w-3xl">
+      Um biarticulado tem 28 metros de comprimento e três módulos separados por duas sanfonas. Abrir todas as tampas do teto para a frente pressuriza a frente e cria um bolsão de ar parado, quente e saturado lá no fundo.
+    </p>
+    
+
+    <!-- Barra de Compartilhamento Rápido -->
+    <div class="mt-6 flex flex-wrap items-center gap-3">
+      <button
+        type="button"
+        onclick="copiarUrlPagina(this)"
+        class="font-ui text-xs md:text-sm font-bold uppercase tracking-wider bg-red-600 hover:bg-red-700 text-white px-5 py-3 transition cursor-pointer"
+      >
+        COPIAR LINK BORALUTAR.COM.BR/AR
+      </button>
+
+      
+      <a
+        href="#esquema"
+        class="font-ui text-xs md:text-sm font-bold uppercase tracking-wider bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-100 px-5 py-3 transition"
+      >
+        VER REGRA 2 – 1 – 2 ↓
+      </a>
+      
+    </div>
+  </header>
+
+  <!-- Figura / Diagrama Principal (Opcional via Front Matter) -->
+  
+  <div class="max-w-4xl mx-auto px-4 pb-8">
+    <figure class="bg-zinc-900 border-2 border-zinc-800 p-2 md:p-4">
+      <div class="flex items-center justify-between px-2 pb-2 font-tech text-[11px] uppercase tracking-widest text-zinc-400">
+        <span>FIG. 01 — TÚNEL DE VENTO LONGITUDINAL</span>
+        <span class="text-green-500">CAPTAÇÃO + EXAUSTÃO</span>
+      </div>
+      <img
+        src="/assets/images/busaobi.jpg"
+        alt="Esquema do fluxo de ar ideal em ônibus biarticulado com 2 escotilhas na frente para captação, 1 no meio e 2 atrás para exaustão"
+        class="w-full h-auto block border border-zinc-800"
+      />
+      
+      <figcaption class="font-tech text-xs text-zinc-400 mt-3 px-1">
+        // O ar entra pela pressão dinâmica na frente, atravessa as duas sanfonas e é sugado pelo Efeito Venturi na traseira.
+      </figcaption>
+      
+    </figure>
+  </div>
+  
+
+  <!-- Cards de Regra em 3 Colunas (Opcional via Front Matter `cards`) -->
+  
+  <section id="esquema" class="max-w-4xl mx-auto px-4 py-8 border-t border-zinc-800">
+    
+    <p class="font-tech text-xs uppercase tracking-widest text-green-500 mb-2">
+      // CONFIGURAÇÃO IDEAL DOS 5 ALÇAPÕES DE TETO
+    </p>
+    
+    
+    <h2 class="font-ui text-2xl md:text-4xl font-black uppercase mb-6">
+      A REGRA DO TÚNEL DE VENTO: 2 – 1 – 2
+    </h2>
+    
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      
+      <div class="bg-zinc-900 border-l-4 border-green-600 p-5">
+        <span class="font-tech text-xs uppercase tracking-widest text-green-500 block mb-1">
+          01 • VAGÃO DA FRENTE
+        </span>
+        <h3 class="font-ui text-xl font-black uppercase text-white mb-2">
+          2 ESCOTILHAS PARA A FRENTE
+        </h3>
+        <p class="font-story text-sm text-zinc-300 leading-relaxed">
+          Abertas com a boca virada para a frente. Funcionam como uma pá (pressão dinâmica), empurrando ar externo limpo para dentro do ônibus em movimento.
+        </p>
+      </div>
+      
+      <div class="bg-zinc-900 border-l-4 border-yellow-500 p-5">
+        <span class="font-tech text-xs uppercase tracking-widest text-yellow-500 block mb-1">
+          02 • VAGÃO DO MEIO
+        </span>
+        <h3 class="font-ui text-xl font-black uppercase text-white mb-2">
+          1 ESCOTILHA PARA TRÁS
+        </h3>
+        <p class="font-story text-sm text-zinc-300 leading-relaxed">
+          Aberta virada para trás. Inicia a descompressão no centro do veículo e ajuda a puxar a corrente de ar através da primeira sanfona.
+        </p>
+      </div>
+      
+      <div class="bg-zinc-900 border-l-4 border-red-600 p-5">
+        <span class="font-tech text-xs uppercase tracking-widest text-red-500 block mb-1">
+          03 • VAGÃO DE TRÁS
+        </span>
+        <h3 class="font-ui text-xl font-black uppercase text-white mb-2">
+          2 ESCOTILHAS PARA TRÁS
+        </h3>
+        <p class="font-story text-sm text-zinc-300 leading-relaxed">
+          Abertas viradas para trás. O vento passando por cima do teto cria sucção (Efeito Venturi), sugando o ar quente e saturado para fora.
+        </p>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  <!-- Corpo Principal do Markdown -->
+  <main class="max-w-4xl mx-auto px-4 py-6 pb-16 conteudo-utilidade">
+    <h2 id="diagnóstico-rápido-dentro-do-ônibus">Diagnóstico rápido dentro do ônibus</h2>
+
+<ul>
+  <li><strong>Ônibus sem ar-condicionado (ou com ar desligado):</strong> Abra o teto na configuração <strong>2 – 1 – 2</strong> e evite escancarar todas as janelas laterais. Deixe frestas ou abra de forma intercalada (uma sim, duas não). Se todas as janelas laterais ficarem totalmente abertas, o vento foge pelas primeiras janelas (efeito Bernoulli) e não chega até o terceiro vagão.</li>
+  <li><strong>Ônibus parado no tubo ou no trânsito lento:</strong> Sem a velocidade do deslocamento, não há pressão dinâmica nem efeito Venturi. Nesse momento, o ar quente naturalmente sobe por <strong>convecção térmica</strong> (efeito chaminé): qualquer alçapão aberto no teto ajuda a liberar o calor acumulado acima das cabeças dos passageiros.</li>
+  <li><strong>Ônibus com ar-condicionado (“recondição”) funcionando:</strong> Mantenha <strong>janelas e escotilhas fechadas</strong> para não jogar fora o ar refrigerado nem desarmar o compressor. A renovação depende da tomada de ar externo no teto. Porém, se o equipamento estiver desligado ou só ventilando ar quente e abafado, aplique imediatamente o esquema <strong>2 – 1 – 2</strong> no teto.</li>
+</ul>
+
+<blockquote class="corte">
+  <blockquote>
+    <p>_ POR QUE ISSO É QUESTÃO DE SAÚDE PÚBLICA?</p>
+  </blockquote>
+
+  <p>O ar exalado pelos passageiros — carregado de calor, gás carbônico (CO<sub>2</sub>) e aerossóis respiratórios — sobe e forma uma camada estagnada logo abaixo do teto, acima da linha das janelas. Sem exaustão traseira no teto, esse bolsão permanece preso dentro do veículo durante toda a viagem.</p>
+</blockquote>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-zinc-800 bg-black py-8">
+    <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <p class="font-ui text-sm font-black uppercase tracking-wider text-white">
+          BORA LUTAR • CURITIBA
+        </p>
+        <p class="font-tech text-xs text-zinc-500 mt-1">
+          // Informação prática para quem constrói e circula na cidade.
+        </p>
+      </div>
+      <a href="/" class="font-tech text-xs uppercase tracking-widest text-zinc-400 hover:text-red-500 transition">
+        INÍCIO ↑
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    function copiarUrlPagina(btn) {
+      const url = window.location.href;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          const original = btn.innerText;
+          btn.innerText = 'LINK COPIADO! COLE NO WHATSAPP';
+          btn.classList.replace('bg-red-600', 'bg-green-600');
+          setTimeout(() => {
+            btn.innerText = original;
+            btn.classList.replace('bg-green-600', 'bg-red-600');
+          }, 2500);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
